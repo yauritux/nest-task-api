@@ -1,0 +1,43 @@
+GET http://localhost:3001/tasks
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InlhdXJpdHV4IiwiaWF0IjoxNzY3NTM3MDczLCJleHAiOjE3Njc1NDA2NzN9.06cO4I-Jf1lM2W_5tQF3wBIEzudA0-Yhp0t1sriFbH8
+
+HTTP/1.1 200  - OK
+x-powered-by: Express
+content-type: application/json; charset=utf-8
+content-length: 167
+etag: W/"a7-pHQoFwlL5o9SFMIDDEgjW/KVaBY"
+date: Sun, 04 Jan 2026 14:35:11 GMT
+connection: close
+###
+GET http://localhost:3001/tasks?status=IN_PROGRESS
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InlhdXJpdHV4IiwiaWF0IjoxNzY3NTM3MDczLCJleHAiOjE3Njc1NDA2NzN9.06cO4I-Jf1lM2W_5tQF3wBIEzudA0-Yhp0t1sriFbH8
+
+HTTP/1.1 200  - OK
+x-powered-by: Express
+content-type: application/json; charset=utf-8
+content-length: 2
+etag: W/"2-l9Fw4VUO7kr8CvBlt4zaMCqXZ0w"
+date: Sun, 04 Jan 2026 14:35:25 GMT
+connection: close
+###
+GET http://localhost:3001/tasks/593822c4-4e1b-4d02-9ef2-c1984957c6ed
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InlhdXJpdHV4IiwiaWF0IjoxNzY3NTM3MDczLCJleHAiOjE3Njc1NDA2NzN9.06cO4I-Jf1lM2W_5tQF3wBIEzudA0-Yhp0t1sriFbH8
+
+HTTP/1.1 404  - Not Found
+x-powered-by: Express
+content-type: application/json; charset=utf-8
+content-length: 111
+etag: W/"6f-BgUVqYzwGF0XeOK/+tJlcC/I23g"
+date: Sun, 04 Jan 2026 14:35:27 GMT
+connection: close
+###
+GET http://localhost:3001/tasks?status=IN_PROGRESS&search=NestJS
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InlhdXJpdHV4IiwiaWF0IjoxNzY3NTM3MDczLCJleHAiOjE3Njc1NDA2NzN9.06cO4I-Jf1lM2W_5tQF3wBIEzudA0-Yhp0t1sriFbH8
+
+HTTP/1.1 200  - OK
+x-powered-by: Express
+content-type: application/json; charset=utf-8
+content-length: 167
+etag: W/"a7-pHQoFwlL5o9SFMIDDEgjW/KVaBY"
+date: Sun, 04 Jan 2026 14:35:29 GMT
+connection: close

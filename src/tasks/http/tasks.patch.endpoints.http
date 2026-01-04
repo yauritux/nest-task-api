@@ -1,0 +1,12 @@
+PATCH http://localhost:3001/tasks/593822c4-4e1b-4d02-9ef2-c1984957c6ed/status
+Content-Type: application/json
+
+{
+    "status": "IN_PROGRESS"
+}
+
+HTTP/1.1 200  - OK
+x-powered-by: Express
+date: Sun, 04 Jan 2026 10:17:58 GMT
+connection: close
+content-length: 0

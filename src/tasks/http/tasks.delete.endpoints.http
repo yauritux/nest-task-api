@@ -1,0 +1,7 @@
+DELETE http://localhost:3001/tasks/abc0d174-4605-4252-8cd1-6e1d2559d0ea
+
+HTTP/1.1 200  - OK
+x-powered-by: Express
+date: Sun, 04 Jan 2026 10:11:59 GMT
+connection: close
+content-length: 0

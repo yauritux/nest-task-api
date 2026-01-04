@@ -1,0 +1,48 @@
+POST http://localhost:3001/tasks
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InlhdXJpdHV4IiwiaWF0IjoxNzY3NTM3MDczLCJleHAiOjE3Njc1NDA2NzN9.06cO4I-Jf1lM2W_5tQF3wBIEzudA0-Yhp0t1sriFbH8
+
+{
+    "title": "Finish up NestJS courses",
+    "description": "Finish up all important NestJS courses before Monday"
+}
+
+HTTP/1.1 201  - Created
+x-powered-by: Express
+content-type: application/json; charset=utf-8
+content-length: 240
+etag: W/"f0-+jJ5LmseUb1xRqDv0aPMjBRl6cA"
+date: Sun, 04 Jan 2026 14:32:26 GMT
+connection: close
+###
+POST http://localhost:3001/tasks
+Content-Type: application/json
+
+{
+    "title": "Recall Temporal in Typescript",
+    "description": "Review back all concepts in Temporal in Typescript 102 courses"
+}
+
+HTTP/1.1 401  - Unauthorized
+x-powered-by: Express
+content-type: application/json; charset=utf-8
+content-length: 43
+etag: W/"2b-dGnJzt6gv1nJjX6DJ9RztDWptng"
+date: Sun, 04 Jan 2026 14:32:30 GMT
+connection: close
+###
+POST http://localhost:3001/tasks
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InlhdXJpdHV4IiwiaWF0IjoxNzY3NTM3MDczLCJleHAiOjE3Njc1NDA2NzN9.06cO4I-Jf1lM2W_5tQF3wBIEzudA0-Yhp0t1sriFbH8
+
+{
+    "title": ""
+}
+
+HTTP/1.1 400  - Bad Request
+x-powered-by: Express
+content-type: application/json; charset=utf-8
+content-length: 114
+etag: W/"72-8aw0Qm9w1KQI/Q5ROig7S3jD+Yg"
+date: Sun, 04 Jan 2026 14:32:42 GMT
+connection: close
